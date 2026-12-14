@@ -1,0 +1,11 @@
+.floatl{
+    width: 800px;
+    height: 400px;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    float: right;
+    
+}

@@ -1,0 +1,16 @@
+.container{
+    display: flex;
+    /* align-items: center; */
+     /* align-items: flex-start; */
+     /* align-items: flex-end; */
+     align-items: stretch;
+    height: 200px;
+    background-color: lightgray;
+}
+
+.box{
+    width: 80px;
+    height: 50px;
+    background-color: orange;
+    margin: 5px;
+}
