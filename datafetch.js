@@ -20,6 +20,7 @@ function fetchNew(){
                                 <td>${user.lastName}</td>
                                 <td>${user.phone}</td>
                                 <td>${user.email}</td>
+                                <td><button type="button" class = "btn btn-primary" onclick='openPopup(${JSON.stringify(user)})'>Edit</button></td>
                             </tr>
                             `
                         ).join("");
@@ -28,6 +29,27 @@ function fetchNew(){
                 console.log(result)
 }
 
+
+function openPopup(user){
+    document.getElementById("firstName").value = user.firstName
+    document.getElementById("lastName").value = user.lastName
+    document.getElementById("email").value = user.email
+    document.getElementById("phone").value = user.phone
+    let popup = new bootstrap.Modal(document.getElementById("popupModel"));
+    popup.show();
+
+
+}
+
+document.getElementById("submit").addEventListener("submit", 
+    function(event){
+        event.preventDefault();
+        let formData = new FormData(event.target)
+        let data = Object.fromEntries(formData.entries())
+        console.log(data)
+    }
+
+)
 
 // fetchData()
 fetchNew()
